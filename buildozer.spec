@@ -10,9 +10,9 @@ version = 1.0
 requirements = python3,kivy
 
 orientation = portrait
+android.api = 35
+android.build_tools_version = 35.0.0
 fullscreen = 0
-
-android.permissions =
 
 [buildozer]
 
