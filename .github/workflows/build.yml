@@ -35,7 +35,11 @@ jobs:
           pip install buildozer==1.5.0 cython==0.29.36
 
       - name: Build APK
-        run: yes | buildozer -v android debug
+        run: |
+          buildozer android debug || true
+          yes | "$HOME/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager" --licenses
+          yes | "$HOME/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager" "build-tools;38.0.0-rc1"
+          buildozer -v android debug
 
       - name: Upload APK
         if: always()
