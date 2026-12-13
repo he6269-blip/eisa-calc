@@ -11,6 +11,7 @@ requirements = python3,kivy
 
 orientation = portrait
 android.api = 35
+android.accept_sdk_license = True
 android.build_tools_version = 35.0.0
 fullscreen = 0
 
